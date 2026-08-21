@@ -115,6 +115,7 @@ export default function Experience() {
                   {item.marker}
                   {item.subYear && <small className="exp-sub-year">{item.subYear}</small>}
                 </span>
+                <span className="exp-marker-connector" aria-hidden="true" />
                 <div className={`exp-node ${item.isNow ? 'exp-node-active' : ''}`} />
               </div>
             </div>
